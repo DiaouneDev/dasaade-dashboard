@@ -8,5 +8,18 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.scss'
 })
 export class App {
-  protected readonly title = signal('dashboard-disaade');
+  protected readonly title = signal('CouveuseCare Dashboard');
+  
+  // Données simulées pour le dashboard
+  protected readonly stats = {
+    activePatients: 12,
+    activeCouveuses: 8,
+    activeAlerts: 3,
+    avgTemperature: '36.8'
+  };
+  
+  protected readonly currentUser = {
+    name: 'Dr. Marie Dubois',
+    role: 'Néonatologue'
+  };
 }
